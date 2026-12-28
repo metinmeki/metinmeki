@@ -3,8 +3,7 @@
   <img src="assets/hero.svg" width="100%" alt="Metin Meki, full-stack developer and AI student. A purple 3D network turns slowly above a moving grid.">
 </picture>
 
-I am a full-stack developer in Duhok, Kurdistan Region of Iraq, and an MSc AI student at the American University of Kurdistan (AUK). I am also a Kaggle Notebooks Expert and a former co-founder of CODA Agency.
-
+I am a full-stack developer in Duhok, Kurdistan Region of Iraq, and an MSc AI student at the American University of Kurdistan (AUK). I am also a Kaggle Notebooks Expert 
 ## Tech stack
 
 <img src="https://skillicons.dev/icons?i=laravel,flask,nextjs,react,flutter,pytorch,mysql,linux" alt="Laravel, Flask, Next.js, React, Flutter, PyTorch, MySQL, Linux">
